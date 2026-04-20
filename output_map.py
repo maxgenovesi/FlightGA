@@ -3,19 +3,6 @@ This file generates an html page that automatically opens a page on the default 
 of our algorithm in a readable wayfor the user on a world map. Features a map with pins for each city, flight information and hotel
 rates displayed on hover, a sidebar with attraction information, costs and days allocated for each city, and a budget breakdown at the
 bottom of the page as well as a flight breakdown for the trip.
-
-GENERATIVE AI USE:
-
-The html generation code to display the output of our algorithm on the world map was obtained through Claude AI with the
-following prompt:
-Make an html page to display the outputs of our algorithm on the world map. The page should include a map with pins for each city on the 
-map, with a hover choice to display the flight and hotel rate information for each city. The page should include a side bar to display the 
-attraction information for each city, as well as the attractoin costs and days allocated to each city. The page should also include a 
-section for a budget breakdown and a summary of the flights to take.
-
-Copilot was used for the autocompletion of comments.
-
-
 """
 
 import json
