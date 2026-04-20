@@ -20,24 +20,6 @@ Environment variables, in a .env file or set manually in the terminal:
     GOOGLE_PLACES_API_KEY – from https://console.cloud.google.com
 """
 
-"""
-GENERATIVE AI USE:
-
-This file was reformatted with Claude AI to remove redundant code and to simplify the structure of our functions.
-The planning of the project functionality and key functions necessary to be implemented, as well as the original functions 
-were done without the use of generative AI, but the refactoring of the code for readability and debugging of the original code was 
-done with the help of Claude AI. The output functions to print the output of our itinerary planning algorithm were obtained using 
-Claude AI, with the following prompt:
-
-The html generation code to display the output of our algorithm on the world amp was obtained through Claude AI with the
-following prompt:
-Make an html page to display the outputs of our algorithm on the world map. The page should include a map with pins for each city on the 
-map, with a hover choice to display the flight and hotel rate information for each city. The page should include a side bar to display the 
-attraction information for each city, as well as the attractoin costs and days allocated to each city. The page should also include a 
-section for a budget breakdown and a summary of the flights to take.
-
-"""
-
 import math
 import random
 import os

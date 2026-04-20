@@ -1,4 +1,4 @@
-# CS4100 Final Project: Travel Itinerary Optimization
+# FlightGA
 
 A Python-based travel planner that builds multi-city trip itineraries by optimizing destination order, attractions, and day allocation, complete with an interactive map display.
 
@@ -8,8 +8,8 @@ A Python-based travel planner that builds multi-city trip itineraries by optimiz
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/defneulusoy/CS4100-final-project.git
-cd CS4100-final-project
+git clone git@github.com:maxgenovesi/FlightGA.git
+cd FlightGA
 ```
 
 2. Make sure Python 3 is installed:
